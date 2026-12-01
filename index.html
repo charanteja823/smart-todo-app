@@ -1,0 +1,83 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart To-Do App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app">
+
+        <header class="header">
+            <div>
+                <h1>My Smart Tasks</h1>
+                <p>Stay organized. Get things done.</p>
+            </div>
+            <div class="date" id="todayDate"></div>
+        </header>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <div class="stat-icon purple">📋</div>
+                <p>Total Tasks</p>
+                <h2 id="total">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon green">✓</div>
+                <p>Completed</p>
+                <h2 id="completed">0</h2>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon orange">⏳</div>
+                <p>Pending</p>
+                <h2 id="pending">0</h2>
+            </div>
+
+        </section>
+
+        <main class="task-container">
+
+            <h2>Create a Task</h2>
+            <p class="subtitle">Add something you want to accomplish today.</p>
+
+            <div class="input-section">
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="What needs to be done?"
+                    maxlength="120"
+                >
+                <button id="addBtn">+ Add Task</button>
+            </div>
+
+            <div class="task-heading">
+                <h2>My Tasks</h2>
+                <span id="taskCount">0 tasks</span>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <div id="emptyMessage" class="empty-message">
+                <div class="empty-icon">📝</div>
+                <h3>No tasks yet!</h3>
+                <p>Add your first task and get started.</p>
+            </div>
+
+        </main>
+
+        <footer>
+            <p>Made with ❤️ | Smart To-Do App</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
